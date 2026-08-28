@@ -1,0 +1,49 @@
+/* Custom styles complementing Tailwind CSS */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+code, pre {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom smooth scrollbar */
+#chat-history::-webkit-scrollbar {
+    width: 6px;
+}
+
+#chat-history::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#chat-history::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+}
+
+.dark #chat-history::-webkit-scrollbar-thumb {
+    background: #475569;
+}
+
+/* Typing indicator wave animation */
+@keyframes typing-bounce {
+    0%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-6px);
+    }
+}
+
+.dot-1 {
+    animation: typing-bounce 1.4s infinite ease-in-out;
+}
+.dot-2 {
+    animation: typing-bounce 1.4s infinite ease-in-out 0.2s;
+}
+.dot-3 {
+    animation: typing-bounce 1.4s infinite ease-in-out 0.4s;
+}
+
